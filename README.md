@@ -1,5 +1,7 @@
 # MacTool-X
 
+> **Guide & Preview:** [amarnl.github.io/guides/mactool-x.html](https://amarnl.github.io/guides/mactool-x.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 (Working)
 
 The **macOS** counterpart to `WinTool-X`: a clean, modular shell toolbox for system status, Homebrew auditing, LaunchAgent inspection, and DNS/network diagnostics.
